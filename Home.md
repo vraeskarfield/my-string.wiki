@@ -1,3 +1,3 @@
 # Welcome to the MyString wiki!
 
-A biblioteca MyString tem a função de ser mais poderosa que a biblioteca `string.h` nativa do C.
+The MyString library is designed to be more powerful than the native C `string.h` library.
