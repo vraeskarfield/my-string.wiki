@@ -52,6 +52,9 @@ The function `isequal_string` is used to compare a MyString object and a char po
 ### Success
 
 - Returns 1 to true.
+
+### Failure
+
 - Returns 0 to false. 
 
 ## Example of usage
