@@ -1,9 +1,7 @@
-# getp_string
+# getp_string - v1.2.0
 
-- Implemented by: Leonardo Alves.
-- Implemented in version: 1.2.0.
-- Linked issue: #30.
-- Linked pull request: #33.
+- Author: Leonardo Alves.
+- Linked: (issue #30) (pr #33).
 
 ## Description
 
