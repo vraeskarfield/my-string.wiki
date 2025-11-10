@@ -1,28 +1,28 @@
-# getp_string - v1.2.0
+# 1. getp_string - v1.2.0
 
 - Author: Leonardo Alves.
 - reviewed by: Leonardo Alves.
 - Linked: (issue #30) (pr #33).
 
-## Description
+## 1.1. Description
 
 The function `getp_string` is used to get the phrase of any MyString object. 
 
-## Signature
+## 1.2. Signature
 
 `char* getp_string (struct MyString object_string);`.
 
-## Expected results
+## 1.3. Expected results
 
-### Success
+### 1.3.1. Success
 
 - Returns `char*` with phrase if is not `null`.
 
-### Failure
+### 1.3.2. Failure
 
 - Returns `null terminator` with phrase if `null`. 
 
-## Example of usage
+## 1.4. Example of usage
 
 ```c
 struct MyString name;
