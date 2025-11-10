@@ -17,6 +17,9 @@ The function `getp_string` is used to get the phrase of any MyString object.
 ### Success
 
 - Returns `char*` with phrase if is not `null`.
+
+### Failure
+
 - Returns `null terminator` with phrase if `null`. 
 
 ## Example of usage
