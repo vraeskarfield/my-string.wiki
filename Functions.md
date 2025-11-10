@@ -1,6 +1,7 @@
 # getp_string - v1.2.0
 
 - Author: Leonardo Alves.
+- reviewed by: Leonardo Alves.
 - Linked: (issue #30) (pr #33).
 
 ## Description
